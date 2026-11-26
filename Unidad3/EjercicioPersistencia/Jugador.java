@@ -42,6 +42,14 @@ public class Jugador {
         this.healthPoints = healthPoints;
     }
 
+     @Override 
+    public String toString()
+    {
+        return "Jugador:" + nombre +
+               "| Alias:" + alias + 
+               "| puntos" + puntos +
+               "| Healthpoints" + healthPoints;
+    }
 
     
 }
